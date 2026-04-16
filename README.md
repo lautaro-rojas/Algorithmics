@@ -1,7 +1,6 @@
 # Algorithmics
 
 ## 1. Sum Multiplier
-Have a function `SumMultiplier(arr)` take the array of numbers stored in `arr` and retur the string **true** if any two number can be mul
 
 Have the function `SumMultiplier(arr)` take the array of numbers stored in `arr` and return the string **true** if any two numbers can be multiplied so that the answer is greater than double the sum of all the elements in the array. If not, return the string **false**. 
 
